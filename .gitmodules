@@ -1,0 +1,12 @@
+[submodule "docker_beginner1_project"]
+	path = docker_beginner1_project
+	url = https://github.com/krishnajamora/docker_beginner1_project
+[submodule "docker_beginner2_project"]
+	path = docker_beginner2_project
+	url = https://github.com/krishnajamora/docker_beginner2_project
+[submodule "ML-MODEL-IN-DOCKER"]
+	path = ML-MODEL-IN-DOCKER
+	url = https://github.com/krishnajamora/ML-MODEL-IN-DOCKER
+[submodule "PRODUCT_RECOMMENDATION_DOCKER"]
+	path = PRODUCT_RECOMMENDATION_DOCKER
+	url = https://github.com/krishnajamora/PRODUCT_RECOMMENDATION_DOCKER
